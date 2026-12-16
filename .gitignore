@@ -6,3 +6,5 @@
 *.log
 exports/*.html
 exports/*.csv
+
+src/main/resources/config.properties
