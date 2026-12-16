@@ -1,0 +1,4 @@
+db.url=jdbc:postgresql://localhost:5432/vehicle_rental_db
+db.username=postgres
+db.password=YOUR_POSTGRES_PASSWORD_HERE
+app.images.dir=vehicle-images

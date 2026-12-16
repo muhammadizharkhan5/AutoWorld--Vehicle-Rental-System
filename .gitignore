@@ -1,0 +1,8 @@
+﻿target/
+.vscode/
+.idea/
+*.class
+*.jar
+*.log
+exports/*.html
+exports/*.csv
